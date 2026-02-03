@@ -1,0 +1,3 @@
+@echo off
+echo Starting Fake News Detection API...
+python app.py
